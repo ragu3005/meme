@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meme Caption Lab</title>
+  <link rel="stylesheet" href="meme.css">
+</head>
+<body>
+
+<h1> Meme Caption Lab</h1>
+
+<div class="container">
+  <label for="template">Choose Meme Template:</label>
+  <select id="template">
+    <option value="https://imgs.search.brave.com/fCeUUrzmo7Yu279ngrdeOl0ukEz8vqN1PHFuKScvz1Q/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93MC5w/ZWFrcHguY29tL3dh/bGxwYXBlci82ODAv/MTEvSEQtd2FsbHBh/cGVyLXNtaWxleS1h/Y3Rvci12aWpheS1p/cy13ZWFyaW5nLWJy/b3duLXQtc2hpcnQt/dmlqYXktdGh1bWJu/YWlsLmpwZw">HAPPY</option>
+    <option value="https://imgs.search.brave.com/eg6C1Ulu9fjwxBQS6BWMAS_R1IM0ZUZvWnSsCMh_OIg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvOTU1/OTg3ODI0L3Bob3Rv/L3BlbnNpdmUtc2Fk/LWJveS10ZWVuYWdl/ci1pbi1hLWJsdWUt/c2hpcnQtYW5kLWpl/YW5zLXNpdHRpbmct/YXQtdGhlLXdpbmRv/dy1hbmQtY2xvc2Vz/LWhpcy1mYWNlLmpw/Zz9zPTYxMng2MTIm/dz0wJms9MjAmYz1L/UGFrU3JaU2tlcjlM/a1k2Si1uc2cxNGVq/V3IySlljQURJeXhZ/RlFlT000PQ">SAD</option>
+    <option value="https://imgs.search.brave.com/y8QE085QecPNLWLQTRXAm0zKnycXakK0NHDLLPa-Png/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzA0LzM4Lzc1LzE3/LzM2MF9GXzQzODc1/MTc0Ml9wNUxIZGdz/OXJ3dEhBc3NLRXNa/eW5NdUU1bW5jWmxV/Ri5qcGc">ANGRY</option>
+    <option value="https://imgs.search.brave.com/QGdBiVUHxLHOABMbjdGxTtOSmXqhyuNAmLBn930DXuU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/ZnJlZS1waG90by9z/dXJwcmlzZWQtZXhj/aXRlZC1wcmV0dHkt/cmVkaGVhZC1naXJs/LXJlYWN0LWF3ZXNv/bWUtbmV3c18xNzY0/MjAtMjEyMjYuanBn/P3NlbXQ9YWlzX2h5/YnJpZCZ3PTc0MCZx/PTgw">SURPRISED</option>
+  </select>
+            <center>or</center>
+  <label for="upload"> Upload Your Own Image:</label>
+  <input type="file" id="upload" accept="image/*">
+
+  <label for="caption">Enter Caption:</label>
+  <input type="text" id="caption" placeholder="Enter your meme caption here...">
+
+  <button id="addMemeBtn">Add Meme</button>
+
+  <div class="meme-gallery" id="memeGallery"></div>
+</div>
+
+<script src="meme.js"></script>
+
+</body>
+</html>
